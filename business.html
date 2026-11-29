@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auspor for Business — Business intelligence from every public word</title>
+  <meta name="description" content="Monitor competitors, suppliers and markets with event timelines, risk alerts, briefings and an event-graph API.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/logo.svg" alt="" width="28" height="28">Auspor</a>
+    <nav class="main">
+      <a href="investors.html">Investors</a>
+      <a href="business.html" class="active">Business</a>
+      <a href="./#engine" class="hide-sm">Technology</a>
+      <a href="careers.html">Careers</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero p-hero">
+    <div class="wrap split">
+      <div>
+        <div class="eyebrow">Auspor for Business</div>
+        <h1>Business intelligence <span class="hl">from every public word.</span></h1>
+        <p class="lead">Competitors expand, suppliers struggle, regulators move. It is all written down somewhere first.
+          Auspor turns that text into event timelines, risk signals and briefings for your teams, or streams the event
+          graph straight into your systems.</p>
+        <span class="soon"><i></i>Pilot partners welcome</span>
+      </div>
+
+      <div class="mock" aria-label="Illustration of an Auspor intelligence brief">
+        <div class="mock-bar"><i></i><i></i><i></i><b>Brief · Voltra Energy</b><span class="il">Illustrative · fictional company</span></div>
+        <div class="mock-body">
+          <div class="tl">
+            <div class="e hot"><div class="d">Nov 27 · State regulator</div><div class="x">Tax credits granted for Georgia site</div><div class="s">Confirms funding · 4 sources</div></div>
+            <div class="e hot"><div class="d">Nov 26 · Press wire</div><div class="x">10-year lithium supply contract signed</div><div class="s">New supplier link: Arden Lithium</div></div>
+            <div class="e"><div class="d">Nov 25 · Regional news</div><div class="x">Breaks ground on $3.2B battery plant</div><div class="s">2,500 jobs planned · 11 sources merged</div></div>
+            <div class="e"><div class="d">Nov 12 · Job boards</div><div class="x">Hiring surge: plant engineering roles</div><div class="s">Leading indicator</div></div>
+          </div>
+          <div class="risk">
+            <div class="hi"><b>High</b>Expansion signal</div>
+            <div><b>Low</b>Supply risk</div>
+            <div><b>Medium</b>Policy exposure</div>
+          </div>
+          <div class="feed">
+            <div class="it"><span class="tm">Action</span><div><b>Notify sales: Voltra will source equipment in 2027</b><p>Recommended by the AI agent from 4 linked events.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">Use cases</div>
+      <h2>Intelligence for every team that watches the market</h2>
+      <div class="feat">
+        <div class="card"><div class="icon">◉</div><h3>Competitor monitoring</h3><p>New products, plants, pricing, hires, partnerships and leadership changes, gathered into one timeline per competitor.</p></div>
+        <div class="card"><div class="icon">⛓</div><h3>Supplier &amp; supply-chain risk</h3><p>Early warning on supplier strikes, shutdowns, lawsuits, sanctions, financial stress and disasters near their sites.</p></div>
+        <div class="card"><div class="icon">⌖</div><h3>Market expansion tracking</h3><p>Who is building where: new facilities, investments, permits and incentives by region and industry.</p></div>
+        <div class="card"><div class="icon">§</div><h3>Policy &amp; regulatory watch</h3><p>Draft rules, decisions, tariffs and export controls linked to the companies and products they affect.</p></div>
+        <div class="card"><div class="icon">$</div><h3>Deals &amp; investment signals</h3><p>Funding rounds, acquisitions, divestitures and capital plans, with the evidence trail behind each one.</p></div>
+        <div class="card"><div class="icon">✎</div><h3>Custom event types</h3><p>Tell us what matters to your business and we train the extractors and alerts for it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="eyebrow">Delivery</div>
+      <h2>Where you need it</h2>
+      <div class="deliver">
+        <div class="card"><h3>Dashboard</h3><p>Explore the event graph by company, industry, region and time.</p></div>
+        <div class="card"><h3>Briefings</h3><p>Daily or weekly reports written by AI agents and grounded in sources.</p></div>
+        <div class="card"><h3>Alerts</h3><p>Signals sent to email, Slack, Teams or a webhook as they happen.</p></div>
+        <div class="card"><h3>API &amp; data feeds</h3><p>Structured events and links for your own models and BI tools.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap code2">
+      <div>
+        <div class="eyebrow">Event API</div>
+        <h2>Structured events, not just headlines</h2>
+        <p class="sub">Every event has an actor, an action, an object, people, organizations, places, a resolved date and
+          its sources. Merged duplicates and links to related events come with it.</p>
+      </div>
+<pre class="example">{
+  <span class="k">"event_id"</span>: <span class="s">"ev_8f21c"</span>,
+  <span class="k">"subject"</span>: <span class="s">"Voltra Energy"</span>,
+  <span class="k">"action"</span>: <span class="s">"break ground"</span>,
+  <span class="k">"object"</span>: <span class="s">"battery plant"</span>,
+  <span class="k">"amount_usd"</span>: <span class="s">3200000000</span>,
+  <span class="k">"locations"</span>: [<span class="s">"Georgia, US"</span>],
+  <span class="k">"event_date"</span>: <span class="s">"2026-11-25"</span>,
+  <span class="k">"sources"</span>: <span class="s">11</span>,
+  <span class="k">"linked"</span>: [<span class="s">"ev_8f3a0"</span>, <span class="s">"ev_8f4d7"</span>],
+  <span class="k">"signal"</span>: { <span class="k">"pattern"</span>: <span class="s">"capacity build-out"</span>, <span class="k">"strength"</span>: <span class="s">0.87</span> }
+}</pre>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap join">
+      <div>
+        <h2>Become a pilot partner</h2>
+        <p class="sub" style="margin-bottom:0">We are working with a small number of early customers to shape the product.</p>
+      </div>
+      <a class="btn" href="investors.html">Looking for the investor product? →</a>
+    </div>
+    <div class="wrap"><p class="disclaimer" style="margin-top:36px">Companies, events and numbers shown on this page are fictional and for illustration only.</p></div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="f-brand"><img src="assets/logo.svg" alt="" width="22" height="22">Auspor <span>© 2026</span></div>
+    <div class="f-links"><a href="investors.html">Investors</a><a href="business.html">Business</a><a href="careers.html">Careers</a></div>
+  </div>
+</footer>
+</body>
+</html>
