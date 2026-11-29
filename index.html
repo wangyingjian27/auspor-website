@@ -8,7 +8,7 @@
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/sky.js" defer></script>
 </head>
@@ -28,6 +28,7 @@
 
 <main>
   <div class="hero sky-hero">
+    <div class="hero-grid"></div>
     <div class="wrap">
       <div class="hero-head">
         <div class="eyebrow">AI · Machine learning · Natural language processing</div>
@@ -40,38 +41,49 @@
       <div class="sky-stage">
         <div class="sky-canvas-wrap">
           <canvas id="sky" aria-label="Animated event graph: articles arrive, their events join the graph, related events grow brighter and form a signal"></canvas>
+          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+          <div class="hud hud-top">
+            <span class="hud-live"><i></i>EVENT GRAPH · LIVE</span>
+            <span class="hud-stats"><span>ARTICLES <b id="hud-articles">0</b></span><span>EVENTS <b id="hud-events">0</b></span><span>LINKS <b id="hud-links">0</b></span><span>MERGED <b id="hud-merged">0</b></span></span>
+          </div>
           <div class="sky-legend">
             <span><i class="lg mol"></i>Article = molecule</span>
-            <span><i class="lg star"></i>Event = atom / star</span>
-            <span><i class="lg merge"></i>Duplicate merged</span>
+            <span><i class="lg star"></i>Event = star</span>
+            <span><i class="lg merge"></i>Merged</span>
             <span><i class="lg sig"></i>Signal</span>
           </div>
-          <div class="sky-note">Live illustration · fictional companies</div>
         </div>
-        <aside id="sky-panel" class="sky-panel" aria-live="polite">
-          <div class="pstep" data-step="articles">
-            <h4><span class="n">1</span>Articles in</h4>
-            <ul id="sp-articles" class="sp-articles"></ul>
+        <aside id="sky-panel" class="sky-panel console" aria-live="polite">
+          <div class="con-head">
+            <span class="con-title"><i class="led"></i>AUSPOR AGENT</span>
+            <span id="sp-state" class="con-state">LISTENING</span>
           </div>
-          <div class="pstep" data-step="signal">
-            <h4><span class="n">2</span>Signal</h4>
-            <p id="sp-pattern"></p>
-            <div class="meter"><span id="sp-meter"></span></div>
-          </div>
-          <div class="pstep" data-step="agent">
-            <h4><span class="n">3</span>AI agent</h4>
-            <p id="sp-agent"></p>
-          </div>
-          <div class="pstep" data-step="intel">
-            <h4><span class="n">4</span>Intelligence</h4>
-            <p id="sp-intel"></p>
-          </div>
-          <div class="pstep" data-step="actions">
-            <h4><span class="n">5</span>Actions</h4>
-            <ul id="sp-actions" class="sp-actions"></ul>
+          <div class="con-body">
+            <div class="pstep" data-step="articles">
+              <h4><span class="n">01</span>Articles in<span class="ts"></span></h4>
+              <ul id="sp-articles" class="sp-articles"></ul>
+            </div>
+            <div class="pstep" data-step="signal">
+              <h4><span class="n">02</span>Signal<span class="ts"></span></h4>
+              <p id="sp-pattern"></p>
+              <div class="meter-row"><div id="sp-meter" class="segs"></div><span id="sp-strength" class="strength">0.00</span></div>
+            </div>
+            <div class="pstep" data-step="agent">
+              <h4><span class="n">03</span>AI agent<span class="ts"></span></h4>
+              <p id="sp-agent" class="mono"></p>
+            </div>
+            <div class="pstep" data-step="intel">
+              <h4><span class="n">04</span>Intelligence<span class="ts"></span></h4>
+              <p id="sp-intel"></p>
+            </div>
+            <div class="pstep" data-step="actions">
+              <h4><span class="n">05</span>Actions<span class="ts"></span></h4>
+              <ul id="sp-actions" class="sp-actions"></ul>
+            </div>
           </div>
         </aside>
       </div>
+      <p class="stage-note">Live illustration with fictional companies and events.</p>
 
       <div class="cta" style="margin-top:34px">
         <a class="btn primary" href="investors.html">For investors</a>

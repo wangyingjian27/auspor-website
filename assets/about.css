@@ -4,9 +4,6 @@
   --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   background: #06080d; }
 
-.metal, .gold-metal { background: var(--chrome); -webkit-background-clip: text; background-clip: text; color: transparent;
-  filter: drop-shadow(0 1px 0 rgba(0,0,0,.6)); }
-.gold-metal { background: var(--gold-chrome); -webkit-background-clip: text; background-clip: text; }
 
 .metal-frame { position: relative; border-radius: 22px; border: 1px solid transparent;
   background: linear-gradient(180deg, #10151f, #0a0e16) padding-box,
@@ -51,6 +48,8 @@
 .ab-fact + .ab-fact { border-left: 1px solid; border-image: linear-gradient(180deg, transparent, rgba(255,255,255,.18), transparent) 1; }
 .ab-fact .k { font-family: var(--mono); font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #7d899f; }
 .ab-fact .v { font-size: clamp(36px, 3.6vw, 52px); font-weight: 900; letter-spacing: -.03em; line-height: 1.05; margin: 26px 0 14px; white-space: nowrap; }
+.ab-fact .v.gold { color: var(--accent); }
+.ab-quote .em { color: #fff; }
 .ab-fact .c { font-size: 15px; color: #94a0b6; line-height: 1.5; }
 
 /* mission */
