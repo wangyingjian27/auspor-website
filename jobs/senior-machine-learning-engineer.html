@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Senior Machine Learning Engineer — Auspor</title>
-  <meta name="description" content="Build and run the language models that turn news and filings into structured market events.">
+  <meta name="description" content="Design the large language models and event graph at the heart of Auspor, and the LLM agents that turn signals into intelligence.">
   <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,39 +30,43 @@
     <a class="back" href="../careers.html">← All roles</a>
     <div class="eyebrow" style="margin-top:22px">Careers</div>
     <h1>Senior Machine Learning Engineer</h1>
-    <div class="meta"><span>Remote (United States)</span><span>Full-time</span><span>Engineering &amp; Research</span></div>
-    <div class="tags"><span class="tag">LLMs</span><span class="tag">NLP</span><span class="tag">PyTorch / MLX</span><span class="tag">Python</span></div>
+    <div class="meta"><span>Remote (United States)</span><span>Full-time</span><span>AI &amp; Machine Learning</span></div>
+    <div class="tags"><span class="tag">LLMs</span><span class="tag">Event graph</span><span class="tag">PyTorch</span><span class="tag">NLP</span><span class="tag">AWS</span><span class="tag">PostgreSQL</span></div>
 
     <h2>About Auspor</h2>
-    <p>Auspor builds market intelligence from text. Our pipeline listens to news, regulatory filings, press releases and public discussion, uses language models to extract structured events (who did what, to whom, when and where), links them to companies and industries, and feeds machine learning models that forecast market moves and track risk. We serve individual investors and businesses.</p>
+    <p>Auspor is an AI startup headquartered in Manhattan, New York. We digest news, filings, press releases and public discussion with large language models, turn every article into structured events, and connect them in an event graph. When related events form a pattern, our AI agents turn the signal into intelligence and actions for individual investors and for businesses.</p>
 
     <h2>The role</h2>
-    <p>You will own the models at the heart of Auspor: local and hosted language models that read articles and filings and extract events, entities and dates, and the neural networks that turn those events into forecasts. You will take models from experiment to production, measure them honestly, and make them fast and cheap enough to run on every article as it arrives.</p>
+    <p>You will design and build the AI core of Auspor: the large language models that read every article and extract its events, the event graph that merges and links those events into patterns and signals, and the LLM agents that analyze each signal and produce intelligence and recommended actions.</p>
 
     <h2>What you will do</h2>
     <ul>
-      <li>Design, fine-tune and evaluate language models for event and entity extraction (prompting, LoRA fine-tuning, distillation from larger models)</li>
-      <li>Build evaluation sets and metrics for recall, precision and date accuracy, and track them release to release</li>
-      <li>Train and validate forecasting models (for example feed-forward networks on event and market features) with strict out-of-sample testing</li>
-      <li>Optimize inference for throughput and cost on Apple silicon and cloud GPUs (quantization, batching, constrained decoding)</li>
-      <li>Work with engineering to ship models into a real-time pipeline with monitoring</li>
+      <li>Design, fine-tune and evaluate large language models for event extraction from news, filings and public text</li>
+      <li>Build the event graph: entity resolution, duplicate merging, linking related events, and scoring patterns and signals</li>
+      <li>Design how we call LLMs to generate intelligence: prompting, retrieval (RAG), tool use and multi-step agents</li>
+      <li>Make models fast and affordable in production: batching, quantization, caching, GPU serving on AWS</li>
+      <li>Build evaluation sets and metrics so every model change is measured before it ships</li>
     </ul>
 
     <h2>What you bring</h2>
     <ul>
-      <li>5+ years of experience in machine learning engineering, including models in production</li>
-      <li>Strong Python and PyTorch (or JAX/MLX); experience with transformer models and modern LLM tooling</li>
-      <li>Hands-on NLP: information extraction, named-entity recognition, entity linking or similar</li>
-      <li>Sound experimental practice: held-out tests, leakage control, baselines and ablations</li>
-      <li>Clear written communication in a remote team</li>
+      <li>5+ years in machine learning, with hands-on work on large language models and NLP</li>
+      <li>Expert Python and PyTorch; experience with Hugging Face Transformers, fine-tuning (LoRA/QLoRA) and LLM serving (vLLM or similar)</li>
+      <li>Experience with graphs: knowledge graphs, graph databases or graph neural networks</li>
+      <li>Experience building RAG systems or LLM agents in production</li>
+      <li>AWS: EKS (Kubernetes), EC2, S3, RDS, Lambda, SQS/SNS, CloudWatch, IAM</li>
+      <li>Databases and SQL: PostgreSQL, MySQL, DynamoDB, Redis; schema design and query tuning</li>
+      <li>Docker, Kubernetes, Terraform and CI/CD (GitHub Actions)</li>
+      <li>Strong communication and comfort working independently in a small remote team</li>
     </ul>
 
     <h2>Nice to have</h2>
     <ul>
-      <li>Experience with financial text, market data or time series</li>
-      <li>Fine-tuning open models (Qwen, Llama, gpt-oss) and serving them efficiently</li>
-      <li>Retrieval, embeddings and vector search</li>
-      <li>Publications or open-source work in NLP or ML</li>
+      <li>Graph databases (Neo4j, Amazon Neptune) and vector search (pgvector, FAISS)</li>
+      <li>AWS SageMaker or Amazon Bedrock</li>
+      <li>Information extraction, entity linking or event detection research</li>
+      <li>Experience with financial news or market data</li>
+      <li>Publications or open-source work in NLP</li>
     </ul>
 
     <h2>How to apply</h2>
