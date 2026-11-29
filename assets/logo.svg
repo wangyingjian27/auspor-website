@@ -1,11 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- lines of language text converge into a spark of intelligence -->
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#f5b544"/>
-      <stop offset="1" stop-color="#6cc4ff"/>
+    <linearGradient id="t" x1="6" y1="0" x2="40" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6cc4ff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#e6f2ff"/>
     </linearGradient>
+    <radialGradient id="g" cx="49" cy="32" r="16" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5b544" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#f5b544" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <circle cx="32" cy="32" r="29" stroke="url(#g)" stroke-width="4"/>
-  <path d="M14 42 L26 30 L34 36 L50 20" stroke="url(#g)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="50" cy="20" r="4.5" fill="#f5b544"/>
+  <circle cx="49" cy="32" r="16" fill="url(#g)"/>
+  <g stroke="url(#t)" stroke-width="6" stroke-linecap="round">
+    <path d="M8 18h20"/>
+    <path d="M8 32h26"/>
+    <path d="M8 46h16"/>
+  </g>
+  <g stroke="#9fd8ff" stroke-width="2.5" stroke-linecap="round" opacity=".85">
+    <path d="M28 18 41 29"/>
+    <path d="M24 46 41 35"/>
+  </g>
+  <path d="M49 20c1.2 7.3 3.7 9.8 11 12-7.3 2.2-9.8 4.7-11 12-1.2-7.3-3.7-9.8-11-12 7.3-2.2 9.8-4.7 11-12Z" fill="#f5b544"/>
+  <circle cx="49" cy="32" r="2.6" fill="#fff7e0"/>
 </svg>
