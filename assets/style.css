@@ -256,3 +256,22 @@ footer.site .f-links { display: flex; gap: 22px; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 @media (max-width: 420px) { nav.main { gap: 12px; } nav.main a { font-size: 14px; } .brand { font-size: 18px; } }
+
+/* about */
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.fact { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; display: flex; flex-direction: column; gap: 2px;
+  background-image: radial-gradient(300px 140px at 100% 0%, rgba(108,196,255,.12), transparent 70%); }
+.fact.gold { background-image: radial-gradient(300px 140px at 100% 0%, rgba(245,181,68,.16), transparent 70%); border-color: rgba(245,181,68,.35); }
+.fact .k { font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.fact b { font-size: 34px; font-weight: 800; letter-spacing: -.02em; margin-top: 6px; }
+.fact.gold b { color: var(--accent); }
+.fact span:last-child { color: var(--muted); font-size: 14px; }
+.chain { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+.chain .lnk { position: relative; background: var(--card); border: 1px solid rgba(108,196,255,.3); border-radius: 14px; padding: 18px; }
+.chain .lnk.gold { border-color: rgba(245,181,68,.45); }
+.chain .lnk b { display: block; font-size: 16px; margin-bottom: 4px; }
+.chain .lnk span { color: var(--muted); font-size: 14px; }
+.chain .lnk:not(:last-child)::after { content: '→'; position: absolute; right: -13px; top: 50%; transform: translateY(-50%); color: var(--accent-2); font-weight: 700; z-index: 1; }
+@media (max-width: 960px) { .facts { grid-template-columns: 1fr 1fr; } .chain { grid-template-columns: 1fr; }
+  .chain .lnk:not(:last-child)::after { content: '↓'; right: auto; left: 50%; top: auto; bottom: -15px; transform: translateX(-50%); } }
+@media (max-width: 420px) { nav.main { gap: 10px; } nav.main a { font-size: 13.5px; } .brand { font-size: 17px; gap: 7px; } .brand img { width: 24px; height: 24px; } }
