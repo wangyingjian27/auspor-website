@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auspor — Market intelligence from the world's text</title>
+  <meta name="description" content="Auspor uses natural language processing and machine learning to turn news, filings and public discussion into structured market intelligence and forecasts, for investors and for businesses.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/logo.svg" alt="" width="28" height="28">Auspor</a>
+    <nav class="main">
+      <a href="#what" class="hide-sm">What we do</a>
+      <a href="#how" class="hide-sm">How it works</a>
+      <a href="#customers">For you</a>
+      <a href="careers.html">Careers</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div class="eyebrow">AI · Machine learning · NLP</div>
+      <h1>Read every signal.<br><span class="hl">See what moves markets.</span></h1>
+      <p class="lead">Auspor reads news, company filings, press releases and public discussion as they appear, extracts
+        the events inside them, and turns them into market intelligence and forecasts you can act on.</p>
+      <div class="cta">
+        <a class="btn primary" href="#customers">See how it helps</a>
+        <a class="btn" href="careers.html">We're hiring</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="what">
+    <div class="wrap">
+      <div class="eyebrow">What we do</div>
+      <h2>From raw text to structured intelligence</h2>
+      <p class="sub">Markets react to words: an earnings release, a regulator's decision, a supplier's warning, a post that
+        spreads. Auspor's name comes from the Latin <em>auspex</em>, the reader of signs. We build the software that
+        reads those signs at machine speed.</p>
+      <div class="grid three">
+        <div class="card">
+          <div class="icon">N</div>
+          <h3>Natural language processing</h3>
+          <p>Language models extract who did what, to whom, when and where from every article, filing and post, and
+            link each event to the companies and industries it touches.</p>
+        </div>
+        <div class="card">
+          <div class="icon">M</div>
+          <h3>Machine learning forecasts</h3>
+          <p>Neural networks combine extracted events with market data to estimate what is likely next: the size of a
+            move, shifts in attention, and risks building up in a sector.</p>
+        </div>
+        <div class="card">
+          <div class="icon">I</div>
+          <h3>Intelligence analysis</h3>
+          <p>Timelines of events for a company, a supply chain or a market, with sources counted and primary documents
+            separated from repeats, so you see what is new and what is noise.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="alt">
+    <div class="wrap">
+      <div class="eyebrow">How it works</div>
+      <h2>A pipeline that listens all day</h2>
+      <p class="sub">Every stage keeps the original time stamps, so every result can be checked against what was known
+        at the moment it was made.</p>
+      <div class="flow">
+        <div class="card"><h3>Listen</h3><p>Hundreds of news feeds, regulators, exchanges, press wires and public
+          forums, polled within minutes of publication.</p></div>
+        <div class="card"><h3>Extract</h3><p>Each article becomes structured events: actor, action, object, people,
+          organizations, places and dates.</p></div>
+        <div class="card"><h3>Link</h3><p>Events are matched to companies, industries and suppliers, and duplicate
+          reports are merged into one story.</p></div>
+        <div class="card"><h3>Forecast</h3><p>Models trained on history turn the event stream into signals, alerts and
+          briefings.</p></div>
+      </div>
+      <div style="margin-top:28px">
+        <p class="note">One article, one extracted event (simplified):</p>
+<pre class="example">{
+  <span class="k">"subject"</span>: <span class="s">"JetBlue Airways"</span>,
+  <span class="k">"action"</span>: <span class="s">"unveil"</span>,
+  <span class="k">"object"</span>: <span class="s">"new domestic first-class seats"</span>,
+  <span class="k">"locations"</span>: [<span class="s">"John F. Kennedy International Airport"</span>],
+  <span class="k">"event_date"</span>: <span class="s">"2026-11-11"</span>,
+  <span class="k">"date_text"</span>: <span class="s">"Wednesday"</span>,
+  <span class="k">"status"</span>: <span class="s">"happened"</span>
+}</pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="customers">
+    <div class="wrap">
+      <div class="eyebrow">For you</div>
+      <h2>Built for investors and for businesses</h2>
+      <div class="grid two">
+        <div class="card">
+          <h3>For investors</h3>
+          <p>Follow the stocks you care about without reading everything.</p>
+          <ul>
+            <li>Real-time event alerts for your watchlist</li>
+            <li>What changed today, and why it may matter</li>
+            <li>Attention and sentiment from news and public discussion</li>
+            <li>Forecasts of how much a stock may move</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>For businesses</h3>
+          <p>Market and competitive intelligence, delivered as data or briefings.</p>
+          <ul>
+            <li>Monitoring of competitors, suppliers and customers</li>
+            <li>Industry and supply-chain event timelines</li>
+            <li>Policy, regulatory and geopolitical risk tracking</li>
+            <li>Structured event data through an API</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="eyebrow">Careers</div>
+      <h2>Join us early</h2>
+      <p class="sub">We are a small team building at the edge of language models, machine learning and finance.
+        We are hiring a Senior Machine Learning Engineer, a Senior Software Engineer and a Data Scientist. All roles
+        are remote within the United States.</p>
+      <a class="btn primary" href="careers.html">View open roles</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>© 2026 Auspor</div>
+    <div><a href="careers.html">Careers</a></div>
+  </div>
+</footer>
+</body>
+</html>
